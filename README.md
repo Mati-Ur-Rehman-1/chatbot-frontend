@@ -1,6 +1,6 @@
 # Chatbot Chat
 
-I don't have a website yet. This is what I want to build first: A website for my business: home, about, services and contact pages.
+ A website for my business: home, about, services and contact pages.
 
 Ask me what you need to know about my business before you start.
 
